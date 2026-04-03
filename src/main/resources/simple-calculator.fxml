@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.VBox ?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.villegascsit228f3guilearningactivityfinal.SimpleCalculatorController">
+    <GridPane alignment="CENTER" hgap="12.0">
+
+        <Label text="1st number" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label text="2nd number" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <Label text="Result" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+        <TextField fx:id="tfNumber1" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <ComboBox fx:id="cbOperations" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <TextField fx:id="tfNumber2" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <Label fx:id="lblResult" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+        <rowConstraints>
+            <RowConstraints/>
+            <RowConstraints/>
+        </rowConstraints>
+
+        <columnConstraints>
+            <ColumnConstraints prefWidth="80.0" halignment="CENTER"/>
+            <ColumnConstraints prefWidth="80.0" halignment="CENTER"/>
+            <ColumnConstraints prefWidth="80.0" halignment="CENTER"/>
+            <ColumnConstraints prefWidth="80.0" halignment="CENTER"/>
+        </columnConstraints>
+    </GridPane>
+    <Button text="Compute Result" onAction="#onButtonComputeClick"/>
+</VBox>

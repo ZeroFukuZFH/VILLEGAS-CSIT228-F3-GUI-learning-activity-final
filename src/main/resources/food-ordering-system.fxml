@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.villegascsit228f3guilearningactivityfinal.FoodOrderingSystemController">
+    <padding>
+        <Insets topRightBottomLeft="20.0"/>
+    </padding>
+
+    <GridPane alignment="CENTER">
+        <Label text="Foods" GridPane.columnIndex="0" GridPane.rowIndex="0" GridPane.halignment="CENTER" />
+        <Label text="Discounts" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <GridPane GridPane.columnIndex="0" GridPane.rowIndex="1">
+            <CheckBox text="Pizza" fx:id="cPizza" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <Label text="Php 100" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <CheckBox text="Burger" fx:id="cBurger" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <Label text="Php 80" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <CheckBox text="Fries" fx:id="cFries" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <Label text="Php 80" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <CheckBox text="SoftDrinks" fx:id="cSoftDrinks" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <Label text="Php 65" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+            <CheckBox text="Tea" fx:id="cTea" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+            <Label text="Php 50" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+            <CheckBox text="Sundae" fx:id="cSundae" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+            <Label text="Php 40" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+            <columnConstraints>
+                <ColumnConstraints minWidth="10.0" prefWidth="100.0"/>
+                <ColumnConstraints minWidth="10.0" prefWidth="100.0"/>
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+            </rowConstraints>
+
+        </GridPane>
+
+
+
+        <GridPane GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <RadioButton text="None" fx:id="rbNone" GridPane.rowIndex="0">
+                <toggleGroup>
+                    <ToggleGroup fx:id="discount"/>
+                </toggleGroup>
+            </RadioButton>
+            <RadioButton text="5% Off" fx:id="rb5" GridPane.rowIndex="1" toggleGroup="$discount"/>
+            <RadioButton text="10% Off" fx:id="rb10" GridPane.rowIndex="2" toggleGroup="$discount"/>
+            <RadioButton text="15% Off" fx:id="rb15" GridPane.rowIndex="3" toggleGroup="$discount"/>
+
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" />
+            </rowConstraints>
+        </GridPane>
+
+        <rowConstraints>
+            <RowConstraints/>
+            <RowConstraints/>
+        </rowConstraints>
+        <columnConstraints>
+            <ColumnConstraints/>
+            <ColumnConstraints/>
+        </columnConstraints>
+    </GridPane>
+    <Button text="Order" onAction="#onButtonOrderClick"/>
+</VBox>

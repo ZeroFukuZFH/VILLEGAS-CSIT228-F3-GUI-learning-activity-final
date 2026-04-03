@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.2-ea" fx:controller="com.example.villegascsit228f3guilearningactivityfinal.NumberCounterController">
+    <Label text="0" fx:id="countLabel"/>
+    <HBox alignment="CENTER" spacing="6.0">
+        <Button text="Decrease" onAction="#onDecrease"/>
+        <Button text="Increase" onAction="#onIncrease"/>
+    </HBox>
+</VBox>
